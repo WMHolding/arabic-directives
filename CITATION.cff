@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "Arabic directives"
+type: software
+authors:
+  - name: WMHolding
+repository-code: https://github.com/WMHolding/arabic-directives
+license: Apache-2.0
